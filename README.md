@@ -11,6 +11,21 @@ Exercício de conexão com banco de dados via PYODBC
   <img src="arquiteturapng.png" alt="Desenho da Arquitetura do Projeto" width="700">
 </p>
 
+## Painel Construído no PowerBI
+
+# Operacional
+
+<p align="center">
+  <img src="Operacional.png" alt="Operacional" width="700">
+</p>
+
+# Gestão
+
+<p align="center">
+  <img src="Gestão.png" alt="Gestão" width="700">
+</p>
+
+
 ## 👥 Integrantes da Equipe
 
 * Victor Araújo Batista
